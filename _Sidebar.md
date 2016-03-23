@@ -1,3 +1,6 @@
 * [Home](Home)
 * [Using](Using)
+* [Node Plugin](Node-Plugin)
+* [Grunt Plugin](Grunt-Plugin)
+* [Gulp Plugin](Gulp-Plugin)
 * [Contributing](Contributing)
