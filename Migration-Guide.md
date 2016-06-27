@@ -1,4 +1,4 @@
-# Changes from 0.x to 1.0
+# Breaking Changes from 0.x to 1.0
 
 ### Node Plugin
 
