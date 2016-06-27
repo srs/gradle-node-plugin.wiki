@@ -13,6 +13,8 @@ Setup the plugin like this:
 ```
 plugins {
   id "com.moowork.node" version "1.0"
+  id "com.moowork.grunt" version "1.0"
+  id "com.moowork.gulp" version "1.0"
 }
 ```
 
@@ -29,4 +31,6 @@ buildscript {
 }
 
 apply plugin: 'com.moowork.node'
+apply plugin: 'com.moowork.grunt'
+apply plugin: 'com.moowork.gulp'
 ```
