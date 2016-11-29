@@ -1,4 +1,11 @@
-This plugin enables you to run any NodeJS script as part of your build. It does not depend on NodeJS (or NPM) being installed on your system. The plugin will download and manage NodeJS distributions, unpack them into your local `.gradle` directory and use them from there.
+This plugin enabled you to use a lot of [NodeJS](https://nodejs.org)-based technologies as part of your 
+build without having NodeJS installed locally on your system. It integrates the following NodeJS-based system
+with Gradle:
+
+* [NodeJS](https://nodejs.org)
+* [Yarn](https://yarnpkg.com/)
+* [Grunt](https://gruntjs.com/)
+* [Gulp](https://gulpjs.com/)
 
 It's actually 3 plugins in one:
 
