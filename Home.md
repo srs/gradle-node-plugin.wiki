@@ -20,4 +20,4 @@ issue to [GitHub Issues](https://github.com/srs/gradle-node-plugin/issues).
 * [Node Plugin](Node Plugin)
 * [Grunt Plugin](Grunt Plugin)
 * [Gulp Plugin](Gulp Plugin)
-* [FAQ](docs/FAQ)
+* [FAQ](FAQ)
