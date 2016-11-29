@@ -90,3 +90,45 @@ task installExpress(type: NpmTask) {
   args = ['install', 'express', '--save-dev']
 }
 ```
+
+
+## Executing Yarn Tasks
+
+When adding the node plugin, you will have a yarn task already added. This task will execute `yarn` and installs all dependencies in `package.json`. It will only run when changes are made to `package.json`, `yarn.lock`, or `node_modules`. Execute it like this:
+
+```bash
+$ gradle yarn
+```
+
+All npm command can also be invoked using underscore notation based on a gradle rule:
+
+```bash
+$ gradle yarn_install
+$ gradle yarn_upgrade
+$ gradle yarn_ls
+$ gradle yarn_cache_clean
+...
+```
+
+These however are not shown when running gradle tasks, as they generated dynamically. However they can be used for dependency declarations, such as:
+
+```gradle
+yarn_install.dependsOn(yarn_cache_clean)
+```
+
+More arguments can be passed via the `build.gradle` file:
+
+```gradle
+yarn_cache_clean {
+  args = ['--no-emoji', '--json']
+}
+```
+
+If you want to extend the tasks more or create custom variants, you can extend the class `YarnTask`:
+
+```gradle
+task addExpress(type: YarnTask) {
+  // add the express package only
+  args = ['add', 'express', '--dev']
+}
+```
