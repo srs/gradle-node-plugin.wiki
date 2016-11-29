@@ -1,5 +1,3 @@
-# Node Plugin
-
 This plugin enables you to run any [NodeJS](https://nodejs.org) script as part of your build. It does
 not depend on NodeJS (or NPM) being installed on your system. The plugin will
 download and manage NodeJS distributions, unpack them into your local `.gradle`
