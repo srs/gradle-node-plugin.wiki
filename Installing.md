@@ -1,16 +1,16 @@
-Releases of this plugin are hosted at [Bintray](http://bintray.com) and is part of the [jCenter
-repository](https://bintray.com/bintray/jcenter). Development builds are published for every commit to the master branch. These `SNAPSHOT`s are hosted on the [OJO repository](http://oss.jfrog.org) and to use them
-you will need to add OJO to your `buildscript` configuration.
 
-It's actually 3 plugins in one:
+Installing the node-related plugins can be done in multiple ways. The easiest is to use the `plugins`-closure 
+in your `build.gradle` file:
 
-* [Node Plugin](Node Plugin) (`com.moowork.node`)
-* [Grunt Plugin](Grunt Plugin) (`com.moowork.grunt`)
-* [Gulp Plugin](Gulp Plugin) (`com.moowork.gulp`)
-
-Setup the plugin like this:
-
+```gradle
+plugins {
+  id "com.moowork.node" version "1.0"
+}
 ```
+
+If you want to install all of the node-plugins (which is pretty uncommon), then write this:
+
+```gradle
 plugins {
   id "com.moowork.node" version "1.0"
   id "com.moowork.grunt" version "1.0"
@@ -18,19 +18,42 @@ plugins {
 }
 ```
 
-Or:
-```
+You can also install the plugins by using the traditional Gradle way:
+
+```gradle
 buildscript {
   repositories {
-    jcenter()
+    maven {
+      url "https://plugins.gradle.org/m2/"
+    } 
   }
- 
+
   dependencies {
     classpath "com.moowork.gradle:gradle-node-plugin:1.0"
   }
 }
 
 apply plugin: 'com.moowork.node'
-apply plugin: 'com.moowork.grunt'
-apply plugin: 'com.moowork.gulp'
+```
+
+
+## Installing snapshots
+
+If you want to install snapshot versions of this plugin, you can add the [OJO repository](http://oss.jfrog.org)
+to your build:
+
+```gradle
+buildscript {
+  repositories {
+    maven {
+      url "http://oss.jfrog.org"
+    } 
+  }
+
+  dependencies {
+    classpath "com.moowork.gradle:gradle-node-plugin:2.0-SNAPSHOT"
+  }
+}
+
+apply plugin: 'com.moowork.node'
 ```
