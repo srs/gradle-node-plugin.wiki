@@ -1,7 +1,0 @@
-* [Home](Home)
-* [Installation](Installation)
-* [Node Plugin](Node-Plugin)
-* [Grunt Plugin](Grunt-Plugin)
-* [Gulp Plugin](Gulp-Plugin)
-* [Contributing](Contributing)
-* [Migration Guide](Migration Guide)
