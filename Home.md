@@ -5,5 +5,3 @@ It's actually 3 plugins in one:
 * [Node Plugin](Node Plugin) (`com.moowork.node`)
 * [Grunt Plugin](Grunt Plugin) (`com.moowork.grunt`)
 * [Gulp Plugin](Gulp Plugin) (`com.moowork.gulp`)
-
-
