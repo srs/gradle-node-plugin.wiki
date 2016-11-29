@@ -6,7 +6,7 @@ plugins {
 }
 ```
 
-# Running a NodeJS Script
+## Running a NodeJS Script
 
 To use this plugin you have to define some tasks in your `build.gradle` file. If you have a NodeJS script in `src/scripts/my.js`, then you can execute this by defining the following Gradle task:
 
@@ -48,3 +48,45 @@ task myScript(type: NodeTask) {
 ```
 
 When executing this for the first time, it will run a nodeSetup task that downloads NodeJS (for your platform) and NPM (Node Package Manager) if on windows (other platforms include it into the distribution).
+
+
+## Executing `npm` Tasks
+
+When adding the node plugin, you will have a `npmInstall` task already added. This task will execute `npm install` and installs all dependencies in `package.json`. It will only run when changes are made to `package.json` or `node_modules`. Execute it like this:
+
+```bash
+$ gradle npmInstall
+```
+
+All npm command can also be invoked using underscore notation based on a gradle rule:
+
+```bash
+$ gradle npm_install
+$ gradle npm_update
+$ gradle npm_list
+$ gradle npm_cache_clean
+...
+```
+
+These however are not shown when running gradle tasks, as they generated dynamically. However they can be used for dependency declarations, such as:
+
+```gradle
+npm_install.dependsOn(npm_cache_clean)
+```
+
+More arguments can be passed via the `build.gradle` file:
+
+```gradle
+npm_update {
+  args = ['--production', '--loglevel', 'warn']
+}
+```
+
+If you want to extend the tasks more or create custom variants, you can extend the class `NpmTask`:
+
+```gradle
+task installExpress(type: NpmTask) {
+  // install the express package only
+  args = ['install', 'express', '--save-dev']
+}
+```
