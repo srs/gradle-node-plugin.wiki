@@ -3,7 +3,7 @@ not depend on NodeJS (or NPM) being installed on your system. The plugin will
 download and manage NodeJS distributions, unpack them into your local `.gradle`
 directory and use them from there. It can also install [NPM](https://www.npmjs.com/) 
 packages from NPM or [Yarn](https://yarnpkg.com/). To start using the plugin, add this into your `build.gradle` 
-file (see [Installing](Installing.md) for details):
+file (see [Installing](Installing) for details):
 
 
 ```gradle
