@@ -16,8 +16,8 @@ It's actually 3 plugins in one:
 Here's how you get started using this plugin. If you do not find what you are looking for, please add an 
 issue to [GitHub Issues](https://github.com/srs/gradle-node-plugin/issues).
 
-* [Installing](Installing.md)
-* [Node Plugin](docs/node-plugin.md)
-* [Grunt Plugin](docs/grunt-plugin.md)
-* [Gulp Plugin](docs/gulp-plugin.md)
-* [FAQ](docs/faq.md)
+* [Installing](Installing)
+* [Node Plugin](Node Plugin)
+* [Grunt Plugin](Grunt Plugin)
+* [Gulp Plugin](Gulp Plugin)
+* [FAQ](docs/FAQ)
