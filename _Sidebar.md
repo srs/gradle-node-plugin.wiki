@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Using](Using)
+* [Installation](Installation)
 * [Node Plugin](Node-Plugin)
 * [Grunt Plugin](Grunt-Plugin)
 * [Gulp Plugin](Gulp-Plugin)
